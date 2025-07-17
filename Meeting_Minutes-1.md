@@ -18,7 +18,8 @@ Created join repository for group uploads.
 
 | Action                                   | Allocated team member(s)       | Deadline     |
 |------------------------------------------|--------------------------------|--------------|
-|                     | Saquib                         | 10/07/2025   |
-| Ensure the Github wiki and coding standers | Sayem, Niloy                  | 17/07/2025   |
+| Decide two feature                    | Saquib                         | 11/07/2025   |
+| coding standers | Sayem                  | 25/07/2025   |
+| Coding documentation, Update Github wiki, discord and trello as Standard form  | Niloy  |  25/07/2025
 
 
