@@ -16,8 +16,9 @@ Created Discord Server and channels.
 Created join repository for group uploads.
  
 
-Action                                 Allocated team member(s)                            deadline
-Create a demo project                            Saquib                                   10/07/2025
-Ensure the Github wiki and coding standers         Sayem, Niloy                           17/07/2025
+| Action                                   | Allocated team member(s)       | Deadline     |
+|------------------------------------------|--------------------------------|--------------|
+|                     | Saquib                         | 10/07/2025   |
+| Ensure the Github wiki and coding standers | Sayem, Niloy                  | 17/07/2025   |
 
 
