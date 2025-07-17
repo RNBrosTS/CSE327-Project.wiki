@@ -18,7 +18,6 @@ Created join repository for group uploads.
 
 Action                                 Allocated team member(s)                            deadline
 Create a demo project                            Saquib                                   10/07/2025
-Make a UI for the Project                        Niloy                                    11/07/2025
-Ensure the Github wiki and code standers         Sayem                                    11/07/2025
+Ensure the Github wiki and coding standers         Sayem, Niloy                           17/07/2025
 
 
