@@ -1,6 +1,6 @@
 # Greetings all to Sports Club Management System!
 
-![](https://github.com/RNBrosTS/CSE327-Project/blob/main/Sports%20club%20icon.png)
+![](https://github.com/RNBrosTS/CSE327-Project/blob/main/Sports%20Club%20Iconic%20icon.png)
 
 ## Group - 1
 ### members: 
