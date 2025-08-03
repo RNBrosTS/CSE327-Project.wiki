@@ -1,6 +1,6 @@
 
 ## Date/Location: 
-###### 04-8-2025, Discord + Google Meet
+###### 04-8-2025, Discord
 
 ## Attendees: Niloy, Saquib, Sayem.
 Start Time: 10:30 pm.
